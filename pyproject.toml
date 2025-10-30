@@ -1,5 +1,5 @@
 [project]
-name = "mong-mcp-server"
+name = "iflow-mcp_mong-mcp-server"
 version = "0.1.0"
 description = "A Docker-like name generator MCP server"
 readme = "README.md"
